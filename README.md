@@ -1,3 +1,7 @@
-# jetshine
+# SayShine
 
-Prototype build. Play: https://andreibohun-hash.github.io/sayshine/
+[Играть в браузере](https://andreibohun-hash.github.io/sayshine/) · [Выбрать любой заказ](https://andreibohun-hash.github.io/sayshine/#unlock)
+
+Расслабляющая 3D-мойка. Смой грязь, устрани вмятины и верни блеск десяти машинам — от сёрф-фургона до самолёта.
+
+Поверни телефон горизонтально. Левый стик отвечает за ходьбу, правый — за поворот камеры. Води пальцем по кузову, чтобы управлять струёй или губкой.
